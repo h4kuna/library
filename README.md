@@ -24,6 +24,12 @@ Open source PHP packages I maintain. All of them are available via [Composer](ht
 | [**memoize**](https://github.com/h4kuna/memoize) | Trait caching method results in memory for one request. | [![Latest stable](https://img.shields.io/packagist/v/h4kuna/memoize.svg?label=)](https://packagist.org/packages/h4kuna/memoize) | [![PHP](https://img.shields.io/packagist/dependency-v/h4kuna/memoize/php.svg?label=)](https://packagist.org/packages/h4kuna/memoize) | [![Downloads](https://img.shields.io/packagist/dm/h4kuna/memoize.svg?label=)](https://packagist.org/packages/h4kuna/memoize) |
 | [**serialize-polyfill**](https://github.com/h4kuna/serialize-polyfill) | Serialization with switchable drivers, including igbinary. | [![Latest stable](https://img.shields.io/packagist/v/h4kuna/serialize-polyfill.svg?label=)](https://packagist.org/packages/h4kuna/serialize-polyfill) | [![PHP](https://img.shields.io/packagist/dependency-v/h4kuna/serialize-polyfill/php.svg?label=)](https://packagist.org/packages/h4kuna/serialize-polyfill) | [![Downloads](https://img.shields.io/packagist/dm/h4kuna/serialize-polyfill.svg?label=)](https://packagist.org/packages/h4kuna/serialize-polyfill) |
 
+## Applications
+
+| Package | Description | Version | PHP | Downloads / month |
+|---|---|---|---|---|
+| [**PHPTv**](https://github.com/h4kuna/PHPTv) | Command line remote control for Sony Android TVs. | [![Latest stable](https://img.shields.io/packagist/v/h4kuna/phptv.svg?label=)](https://packagist.org/packages/h4kuna/phptv) | [![PHP](https://img.shields.io/packagist/dependency-v/h4kuna/phptv/php.svg?label=)](https://packagist.org/packages/h4kuna/phptv) | [![Downloads](https://img.shields.io/packagist/dm/h4kuna/phptv.svg?label=)](https://packagist.org/packages/h4kuna/phptv) |
+
 ## Co-maintained
 
 | Package | Description | Version | PHP | Downloads / month |
